@@ -1,0 +1,7 @@
+aws_region = "us-east-1"
+
+# Replace ACCOUNT-ID with the AWS account ID to make the bucket name unique.
+state_bucket_name = "muyiwadoes-login-terraform-state-ACCOUNT-ID"
+
+state_lock_table_name = "login-terraform-state-locks"
+environment           = "shared"
